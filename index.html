@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Agenda de Contactos</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <h1>Agenda de Contactos</h1>
+
+  <input type="text" id="nombre" placeholder="Nombre" />
+  <input type="text" id="telefono" placeholder="Teléfono" />
+  <button onclick="crearContacto()">Crear</button>
+  <br>
+
+  <button onclick="listarContactos()">Listar Todos</button>
+  <br>
+
+  <input type="text" id="buscar" placeholder="Buscar por nombre" />
+  <button onclick="buscarContacto()">Buscar</button>
+  <br>
+
+  <input type="text" id="eliminar" placeholder="Eliminar por nombre" />
+  <button onclick="eliminarContacto()">Eliminar</button>
+
+  <pre id="resultado"></pre>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
